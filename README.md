@@ -51,17 +51,17 @@ On the wire the 1571 behaves like a 1541 with SpeedDos26: every SpeedDos26 kerna
 
 | File | Size | Purpose |
 |---|---|---|
-| [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) | 8 KB | C64 kernal (`$E000`–`$FFFF`): SpeedDOS parallel, JiffyDOS and serial in one kernal |
-| [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin) | 16 KB | BASIC and kernal for the C64 II (ROM 251913) and for the C64 mode of the C128 |
-| [`C1541SpeedDOS26.bin`](rom/C1541SpeedDOS26.bin) | 8 KB | Upper ROM of the 1541 (`$E000`–`$FFFF`); the lower Commodore ROM 325302-01 stays in the drive |
-| [`C1541IISpeedDOS26.bin`](rom/C1541IISpeedDOS26.bin) | 16 KB | ROM of the 1541-II (`$C000`–`$FFFF`); also the content of bank 3 of the 1541 Multi-Speeder V3 |
-| [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin) | 32 KB | DOS ROM (`$8000`–`$FFFF`) for the external 1571 (replaces 310654-05) |
-| [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin) | 32 KB | DOS ROM (`$8000`–`$FFFF`) for the 1571 in the C128DCR (replaces 318047-01) |
-| [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) | 16 KB | Kernal of the C128 (`$C000`–`$FFFF`) with German keyboard (DIN) |
-| [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin) | 16 KB | Kernal of the C128 (`$C000`–`$FFFF`) with US keyboard |
-| [`VIC20SpeedDos26PAL.bin`](rom/VIC20SpeedDos26PAL.bin) | 8 KB | Kernal of the VIC-20 (`$E000`–`$FFFF`) for PAL (replaces 901486-07) |
-| [`VIC20SpeedDos26NTSC.bin`](rom/VIC20SpeedDos26NTSC.bin) | 8 KB | Kernal of the VIC-20 (`$E000`–`$FFFF`) for NTSC (replaces 901486-06) |
-| [`C1541_29F040.BIN`](rom/C1541_29F040.BIN) | 512 KB | Complete EPROM image for the 1541 Switchless Multi-Speeder V3 with SpeedDos26 in bank 3 |
+| [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) | 8 KB | C64 kernal (`$E000`–`$FFFF`): SpeedDOS parallel, JiffyDOS and serial in one kernal |
+| [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true) | 16 KB | BASIC and kernal for the C64 II (ROM 251913) and for the C64 mode of the C128 |
+| [`C1541SpeedDOS26.bin`](rom/C1541SpeedDOS26.bin?raw=true) | 8 KB | Upper ROM of the 1541 (`$E000`–`$FFFF`); the lower Commodore ROM 325302-01 stays in the drive |
+| [`C1541IISpeedDOS26.bin`](rom/C1541IISpeedDOS26.bin?raw=true) | 16 KB | ROM of the 1541-II (`$C000`–`$FFFF`); also the content of bank 3 of the 1541 Multi-Speeder V3 |
+| [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin?raw=true) | 32 KB | DOS ROM (`$8000`–`$FFFF`) for the external 1571 (replaces 310654-05) |
+| [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin?raw=true) | 32 KB | DOS ROM (`$8000`–`$FFFF`) for the 1571 in the C128DCR (replaces 318047-01) |
+| [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) | 16 KB | Kernal of the C128 (`$C000`–`$FFFF`) with German keyboard (DIN) |
+| [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true) | 16 KB | Kernal of the C128 (`$C000`–`$FFFF`) with US keyboard |
+| [`VIC20SpeedDos26PAL.bin`](rom/VIC20SpeedDos26PAL.bin?raw=true) | 8 KB | Kernal of the VIC-20 (`$E000`–`$FFFF`) for PAL (replaces 901486-07) |
+| [`VIC20SpeedDos26NTSC.bin`](rom/VIC20SpeedDos26NTSC.bin?raw=true) | 8 KB | Kernal of the VIC-20 (`$E000`–`$FFFF`) for NTSC (replaces 901486-06) |
+| [`C1541_29F040.BIN`](rom/C1541_29F040.BIN?raw=true) | 512 KB | Complete EPROM image for the 1541 Switchless Multi-Speeder V3 with SpeedDos26 in bank 3 |
 
 The checksums of all files are in [`CHECKSUMS.md5`](CHECKSUMS.md5) and [`CHECKSUMS.sha256`](CHECKSUMS.sha256); the manual also states the MD5 of every ROM file.
 
@@ -69,19 +69,19 @@ The checksums of all files are in [`CHECKSUMS.md5`](CHECKSUMS.md5) and [`CHECKSU
 
 | Your hardware | Drive ROM | Kernal | Documentation |
 |---|---|---|---|
-| **1541 with two 8 KB ROMs** and SpeedDOS parallel cable | [`C1541SpeedDOS26.bin`](rom/C1541SpeedDOS26.bin): replace only the upper ROM UB4 (901229, `$E000`–`$FFFF`); UB3 (325302-01) stays | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) | [Manual](manuals/en/SpeedDos26_Manual.pdf) |
-| **1541-II** (one 16 KB ROM) and SpeedDOS parallel cable | [`C1541IISpeedDOS26.bin`](rom/C1541IISpeedDOS26.bin): replace ROM U4 (251968) | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) | [Manual](manuals/en/SpeedDos26_Manual.pdf) |
-| **1541 with Switchless Multi-Speeder V3** and SpeedDOS parallel cable on the VIA | [`C1541_29F040.BIN`](rom/C1541_29F040.BIN): flash EPROM of the Multi-Speeder; SpeedDos26 is in bank 3 | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) | [Manual](manuals/en/SpeedDos26_Manual.pdf), chapter 2; hardware: [repository](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1541) |
-| **External 1571 or C128DCR with 1571 Switchless Multi-Speeder V3** (6821 PIA and connector CN1 on the board) | External 1571: [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin); C128DCR: [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin); into the upper half of a bank of the flash EPROM (`$x8000`–`$xFFFF`); banks 5 and 6 in the ready-made images | C64: [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) or [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin); C128: [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) or [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin) plus `C64IISpeedDos26.bin` for C64 mode | [Manual](manuals/en/SpeedDos26_Manual.pdf), chapter “SpeedDos26 for the 1571 and the C128”; [1571 notes](docs/en/c1571-firmware.md); hardware: [external 1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1571), [C128DCR](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571) |
-| **1571 without Multi-Speeder, with the PIA parallel port** (adapter in the CPU socket; **draft**, see below) | [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin) (external 1571) or [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin) (C128DCR) as a 27C256 EPROM in the ROM socket of the drive | as above | [Manual](manuals/en/SpeedDos26_Manual.pdf), same chapter, with the schematic |
+| **1541 with two 8 KB ROMs** and SpeedDOS parallel cable | [`C1541SpeedDOS26.bin`](rom/C1541SpeedDOS26.bin?raw=true): replace only the upper ROM UB4 (901229, `$E000`–`$FFFF`); UB3 (325302-01) stays | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) | [Manual](manuals/en/SpeedDos26_Manual.pdf) |
+| **1541-II** (one 16 KB ROM) and SpeedDOS parallel cable | [`C1541IISpeedDOS26.bin`](rom/C1541IISpeedDOS26.bin?raw=true): replace ROM U4 (251968) | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) | [Manual](manuals/en/SpeedDos26_Manual.pdf) |
+| **1541 with Switchless Multi-Speeder V3** and SpeedDOS parallel cable on the VIA | [`C1541_29F040.BIN`](rom/C1541_29F040.BIN?raw=true): flash EPROM of the Multi-Speeder; SpeedDos26 is in bank 3 | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) | [Manual](manuals/en/SpeedDos26_Manual.pdf), chapter 2; hardware: [repository](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1541) |
+| **External 1571 or C128DCR with 1571 Switchless Multi-Speeder V3** (6821 PIA and connector CN1 on the board) | External 1571: [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin?raw=true); C128DCR: [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin?raw=true); into the upper half of a bank of the flash EPROM (`$x8000`–`$xFFFF`); banks 5 and 6 in the ready-made images | C64: [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) or [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true); C128: [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) or [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true) plus `C64IISpeedDos26.bin` for C64 mode | [Manual](manuals/en/SpeedDos26_Manual.pdf), chapter “SpeedDos26 for the 1571 and the C128”; [1571 notes](docs/en/c1571-firmware.md); hardware: [external 1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1571), [C128DCR](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571) |
+| **1571 without Multi-Speeder, with the PIA parallel port** (adapter in the CPU socket; **draft**, see below) | [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin?raw=true) (external 1571) or [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin?raw=true) (C128DCR) as a 27C256 EPROM in the ROM socket of the drive | as above | [Manual](manuals/en/SpeedDos26_Manual.pdf), same chapter, with the schematic |
 
-**C64 II (short board) and C128 in C64 mode:** BASIC and kernal share one ROM chip (251913). Use [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin) (16 KB, BASIC and kernal in one file) there instead of `C64SpeedDos26.bin`.
+**C64 II (short board) and C128 in C64 mode:** BASIC and kernal share one ROM chip (251913). Use [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true) (16 KB, BASIC and kernal in one file) there instead of `C64SpeedDos26.bin`.
 
 **The two 1571 ROMs are not interchangeable:** the external 1571 and the 1571 in the C128DCR have different hardware and therefore each need their own version; both behave the same.
 
-**C128:** For C128 mode, [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) (German keyboard, DIN) or [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin) (US keyboard) replaces the kernal ROM of the C128 (318020-05, 16 KB). In the kernal switcher of the C128DCR the file belongs at `$xC000` of the bank, `C64IISpeedDos26.bin` at `$x8000`.
+**C128:** For C128 mode, [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) (German keyboard, DIN) or [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true) (US keyboard) replaces the kernal ROM of the C128 (318020-05, 16 KB). In the kernal switcher of the C128DCR the file belongs at `$xC000` of the bank, `C64IISpeedDos26.bin` at `$x8000`.
 
-**VIC20/VC20:** [`VIC20SpeedDos26PAL.bin`](rom/VIC20SpeedDos26PAL.bin) (PAL) or [`VIC20SpeedDos26NTSC.bin`](rom/VIC20SpeedDos26NTSC.bin) (NTSC) replaces the kernal ROM of the VIC-20 (901486-07 or 901486-06, 8 KB). It works with every drive ROM in the table above. A parallel cable for the C64 does not fit the VIC-20 unchanged: the wire from pin 8 of the user port must go to pin M. See the [manual](manuals/en/SpeedDos26_Manual.pdf), chapter “SpeedDos26 for VIC20/VC20”, and the [VIC-20 notes](docs/en/vic20-kernal.md).
+**VIC20/VC20:** [`VIC20SpeedDos26PAL.bin`](rom/VIC20SpeedDos26PAL.bin?raw=true) (PAL) or [`VIC20SpeedDos26NTSC.bin`](rom/VIC20SpeedDos26NTSC.bin?raw=true) (NTSC) replaces the kernal ROM of the VIC-20 (901486-07 or 901486-06, 8 KB). It works with every drive ROM in the table above. A parallel cable for the C64 does not fit the VIC-20 unchanged: the wire from pin 8 of the user port must go to pin M. See the [manual](manuals/en/SpeedDos26_Manual.pdf), chapter “SpeedDos26 for VIC20/VC20”, and the [VIC-20 notes](docs/en/vic20-kernal.md).
 
 The kernal also works without the parallel cable and with any drive: on every access it detects by itself whether the addressed device supports the parallel cable, JiffyDOS or only the serial bus.
 
@@ -399,17 +399,17 @@ Auf der Leitung verhält sich die 1571 wie eine 1541 mit SpeedDos26: Jeder Speed
 
 | Datei | Größe | Zweck |
 |---|---|---|
-| [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) | 8 KB | C64-Kernal (`$E000`–`$FFFF`): SpeedDOS parallel, JiffyDOS und seriell in einem Kernal |
-| [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin) | 16 KB | BASIC und Kernal für den C64 II (ROM 251913) und für den C64-Modus des C128 |
-| [`C1541SpeedDOS26.bin`](rom/C1541SpeedDOS26.bin) | 8 KB | Oberes ROM der 1541 (`$E000`–`$FFFF`); das untere Commodore-ROM 325302-01 bleibt im Laufwerk |
-| [`C1541IISpeedDOS26.bin`](rom/C1541IISpeedDOS26.bin) | 16 KB | ROM der 1541-II (`$C000`–`$FFFF`); auch der Inhalt von Bank 3 des 1541 Multi-Speeder V3 |
-| [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin) | 32 KB | DOS-ROM (`$8000`–`$FFFF`) für die externe 1571 (ersetzt 310654-05) |
-| [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin) | 32 KB | DOS-ROM (`$8000`–`$FFFF`) für die 1571 im C128DCR (ersetzt 318047-01) |
-| [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) | 16 KB | Kernal des C128 (`$C000`–`$FFFF`) mit deutscher Tastatur (DIN) |
-| [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin) | 16 KB | Kernal des C128 (`$C000`–`$FFFF`) mit US-Tastatur |
-| [`VIC20SpeedDos26PAL.bin`](rom/VIC20SpeedDos26PAL.bin) | 8 KB | Kernal des VIC-20 (`$E000`–`$FFFF`) für PAL (ersetzt 901486-07) |
-| [`VIC20SpeedDos26NTSC.bin`](rom/VIC20SpeedDos26NTSC.bin) | 8 KB | Kernal des VIC-20 (`$E000`–`$FFFF`) für NTSC (ersetzt 901486-06) |
-| [`C1541_29F040.BIN`](rom/C1541_29F040.BIN) | 512 KB | Vollständiges EPROM-Abbild für den 1541 Switchless Multi-Speeder V3 mit SpeedDos26 in Bank 3 |
+| [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) | 8 KB | C64-Kernal (`$E000`–`$FFFF`): SpeedDOS parallel, JiffyDOS und seriell in einem Kernal |
+| [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true) | 16 KB | BASIC und Kernal für den C64 II (ROM 251913) und für den C64-Modus des C128 |
+| [`C1541SpeedDOS26.bin`](rom/C1541SpeedDOS26.bin?raw=true) | 8 KB | Oberes ROM der 1541 (`$E000`–`$FFFF`); das untere Commodore-ROM 325302-01 bleibt im Laufwerk |
+| [`C1541IISpeedDOS26.bin`](rom/C1541IISpeedDOS26.bin?raw=true) | 16 KB | ROM der 1541-II (`$C000`–`$FFFF`); auch der Inhalt von Bank 3 des 1541 Multi-Speeder V3 |
+| [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin?raw=true) | 32 KB | DOS-ROM (`$8000`–`$FFFF`) für die externe 1571 (ersetzt 310654-05) |
+| [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin?raw=true) | 32 KB | DOS-ROM (`$8000`–`$FFFF`) für die 1571 im C128DCR (ersetzt 318047-01) |
+| [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) | 16 KB | Kernal des C128 (`$C000`–`$FFFF`) mit deutscher Tastatur (DIN) |
+| [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true) | 16 KB | Kernal des C128 (`$C000`–`$FFFF`) mit US-Tastatur |
+| [`VIC20SpeedDos26PAL.bin`](rom/VIC20SpeedDos26PAL.bin?raw=true) | 8 KB | Kernal des VIC-20 (`$E000`–`$FFFF`) für PAL (ersetzt 901486-07) |
+| [`VIC20SpeedDos26NTSC.bin`](rom/VIC20SpeedDos26NTSC.bin?raw=true) | 8 KB | Kernal des VIC-20 (`$E000`–`$FFFF`) für NTSC (ersetzt 901486-06) |
+| [`C1541_29F040.BIN`](rom/C1541_29F040.BIN?raw=true) | 512 KB | Vollständiges EPROM-Abbild für den 1541 Switchless Multi-Speeder V3 mit SpeedDos26 in Bank 3 |
 
 Die Prüfsummen aller Dateien stehen in [`CHECKSUMS.md5`](CHECKSUMS.md5) und [`CHECKSUMS.sha256`](CHECKSUMS.sha256); das Handbuch nennt zusätzlich die MD5 jeder ROM-Datei.
 
@@ -417,19 +417,19 @@ Die Prüfsummen aller Dateien stehen in [`CHECKSUMS.md5`](CHECKSUMS.md5) und [`C
 
 | Deine Hardware | Laufwerks-ROM | Kernal | Dokumentation |
 |---|---|---|---|
-| **1541 mit zwei 8-KB-ROMs** und SpeedDOS-Parallelkabel | [`C1541SpeedDOS26.bin`](rom/C1541SpeedDOS26.bin): nur das obere ROM UB4 (901229, `$E000`–`$FFFF`) ersetzen; UB3 (325302-01) bleibt | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) | [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf) |
-| **1541-II** (ein 16-KB-ROM) und SpeedDOS-Parallelkabel | [`C1541IISpeedDOS26.bin`](rom/C1541IISpeedDOS26.bin): ROM U4 (251968) ersetzen | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) | [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf) |
-| **1541 mit Switchless Multi-Speeder V3** und SpeedDOS-Parallelkabel am VIA | [`C1541_29F040.BIN`](rom/C1541_29F040.BIN): Flash-EPROM des Multi-Speeders; SpeedDos26 liegt in Bank 3 | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) | [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf), Kapitel 2; Hardware: [Repository](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1541) |
-| **Externe 1571 oder C128DCR mit 1571 Switchless Multi-Speeder V3** (6821-PIA und Anschluss CN1 auf der Platine) | Externe 1571: [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin); C128DCR: [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin); in die obere Hälfte einer Bank des Flash-EPROMs (`$x8000`–`$xFFFF`); in den fertigen Abbildern Bank 5 und 6 | C64: [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin) oder [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin); C128: [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) oder [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin) und `C64IISpeedDos26.bin` für den C64-Modus | [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf), Kapitel „SpeedDos26 für 1571 und C128“; [1571-Notizen](docs/de/c1571-firmware.md); Hardware: [externe 1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1571), [C128DCR](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571) |
-| **1571 ohne Multi-Speeder, mit dem PIA-Parallelport** (Adapter im CPU-Sockel; **Entwurf**, siehe unten) | [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin) (externe 1571) bzw. [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin) (C128DCR) als EPROM 27C256 in den ROM-Sockel des Laufwerks | wie oben | [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf), dasselbe Kapitel, mit dem Schaltplan |
+| **1541 mit zwei 8-KB-ROMs** und SpeedDOS-Parallelkabel | [`C1541SpeedDOS26.bin`](rom/C1541SpeedDOS26.bin?raw=true): nur das obere ROM UB4 (901229, `$E000`–`$FFFF`) ersetzen; UB3 (325302-01) bleibt | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) | [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf) |
+| **1541-II** (ein 16-KB-ROM) und SpeedDOS-Parallelkabel | [`C1541IISpeedDOS26.bin`](rom/C1541IISpeedDOS26.bin?raw=true): ROM U4 (251968) ersetzen | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) | [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf) |
+| **1541 mit Switchless Multi-Speeder V3** und SpeedDOS-Parallelkabel am VIA | [`C1541_29F040.BIN`](rom/C1541_29F040.BIN?raw=true): Flash-EPROM des Multi-Speeders; SpeedDos26 liegt in Bank 3 | [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) | [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf), Kapitel 2; Hardware: [Repository](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1541) |
+| **Externe 1571 oder C128DCR mit 1571 Switchless Multi-Speeder V3** (6821-PIA und Anschluss CN1 auf der Platine) | Externe 1571: [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin?raw=true); C128DCR: [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin?raw=true); in die obere Hälfte einer Bank des Flash-EPROMs (`$x8000`–`$xFFFF`); in den fertigen Abbildern Bank 5 und 6 | C64: [`C64SpeedDos26.bin`](rom/C64SpeedDos26.bin?raw=true) oder [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true); C128: [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) oder [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true) und `C64IISpeedDos26.bin` für den C64-Modus | [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf), Kapitel „SpeedDos26 für 1571 und C128“; [1571-Notizen](docs/de/c1571-firmware.md); Hardware: [externe 1571](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-1571), [C128DCR](https://github.com/FraEgg/Switchless-Multi-Speeder-Commodore-C128DCR-1571) |
+| **1571 ohne Multi-Speeder, mit dem PIA-Parallelport** (Adapter im CPU-Sockel; **Entwurf**, siehe unten) | [`C1571SpeedDOS26.bin`](rom/C1571SpeedDOS26.bin?raw=true) (externe 1571) bzw. [`C1571CRSpeedDOS26.bin`](rom/C1571CRSpeedDOS26.bin?raw=true) (C128DCR) als EPROM 27C256 in den ROM-Sockel des Laufwerks | wie oben | [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf), dasselbe Kapitel, mit dem Schaltplan |
 
-**C64 II (Kurzplatine) und C128 im C64-Modus:** BASIC und Kernal liegen in einem einzigen ROM-Baustein (251913). Dort [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin) (16 KB, BASIC und Kernal in einer Datei) statt `C64SpeedDos26.bin` verwenden.
+**C64 II (Kurzplatine) und C128 im C64-Modus:** BASIC und Kernal liegen in einem einzigen ROM-Baustein (251913). Dort [`C64IISpeedDos26.bin`](rom/C64IISpeedDos26.bin?raw=true) (16 KB, BASIC und Kernal in einer Datei) statt `C64SpeedDos26.bin` verwenden.
 
 **Die beiden 1571-ROMs sind nicht austauschbar:** Die externe 1571 und die 1571 im C128DCR haben verschiedene Hardware und brauchen deshalb je ihre eigene Fassung; beide verhalten sich gleich.
 
-**C128:** Für den C128-Modus ersetzt [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin) (deutsche Tastatur, DIN) oder [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin) (US-Tastatur) das Kernal-ROM des C128 (318020-05, 16 KB). Im Kernal-Umschalter des C128DCR gehört die Datei nach `$xC000` der Bank, `C64IISpeedDos26.bin` nach `$x8000`.
+**C128:** Für den C128-Modus ersetzt [`C128SpeedDos26-DE.bin`](rom/C128SpeedDos26-DE.bin?raw=true) (deutsche Tastatur, DIN) oder [`C128SpeedDos26-EN.bin`](rom/C128SpeedDos26-EN.bin?raw=true) (US-Tastatur) das Kernal-ROM des C128 (318020-05, 16 KB). Im Kernal-Umschalter des C128DCR gehört die Datei nach `$xC000` der Bank, `C64IISpeedDos26.bin` nach `$x8000`.
 
-**VIC20/VC20:** [`VIC20SpeedDos26PAL.bin`](rom/VIC20SpeedDos26PAL.bin) (PAL) oder [`VIC20SpeedDos26NTSC.bin`](rom/VIC20SpeedDos26NTSC.bin) (NTSC) ersetzt das Kernal-ROM des VIC-20 (901486-07 bzw. 901486-06, 8 KB). Er arbeitet mit jedem Laufwerks-ROM der Tabelle oben. Ein Parallelkabel für den C64 passt am VIC-20 nicht unverändert: die Ader von Pin 8 des Userports muss an Pin M liegen. Siehe [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf), Kapitel „SpeedDos26 für VIC20/VC20“, und die [VIC-20-Notizen](docs/de/vic20-kernal.md).
+**VIC20/VC20:** [`VIC20SpeedDos26PAL.bin`](rom/VIC20SpeedDos26PAL.bin?raw=true) (PAL) oder [`VIC20SpeedDos26NTSC.bin`](rom/VIC20SpeedDos26NTSC.bin?raw=true) (NTSC) ersetzt das Kernal-ROM des VIC-20 (901486-07 bzw. 901486-06, 8 KB). Er arbeitet mit jedem Laufwerks-ROM der Tabelle oben. Ein Parallelkabel für den C64 passt am VIC-20 nicht unverändert: die Ader von Pin 8 des Userports muss an Pin M liegen. Siehe [Handbuch](manuals/de/SpeedDos26_Handbuch.pdf), Kapitel „SpeedDos26 für VIC20/VC20“, und die [VIC-20-Notizen](docs/de/vic20-kernal.md).
 
 Der Kernal arbeitet auch ohne Parallelkabel und mit jedem Laufwerk: Er erkennt bei jedem Zugriff selbst, ob das angesprochene Gerät das Parallelkabel, JiffyDOS oder nur den seriellen Bus beherrscht.
 

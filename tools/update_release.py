@@ -133,7 +133,7 @@ def main():
         for p in sorted((REPO / 'rom').iterdir()):
             if p.name not in published:
                 bad.append('not on the list of published ROMs: rom/%s' % p.name)
-            elif '(rom/%s)' % p.name not in readme:
+            elif '(rom/%s)' % p.name not in readme and '(rom/%s?raw=true)' % p.name not in readme:
                 bad.append('README.md does not describe rom/%s' % p.name)
 
     # The notes are derived by hand; a changed German source makes both languages stale.
